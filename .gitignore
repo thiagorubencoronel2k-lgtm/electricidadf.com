@@ -1,0 +1,13 @@
+# System Files
+.DS_Store
+Thumbs.db
+*.log
+
+# Cache / Editor Files
+.gemini/
+.agents/
+.vscode/
+.idea/
+
+# Local Utilities
+serve.ps1

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ElectroServicios Buenos Aires - Instalaciones y Reparaciones Eléctricas</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0052FF",
+                        "secondary": "#FFD700",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#191c1d",
+                        "tertiary": "#4f4e4e",
+                        "surface": "#f8f9fa",
+                        "background": "#f8f9fa",
+                        "on-background": "#191c1d",
+                        "on-surface": "#191c1d",
+                        "surface-variant": "#e1e3e4",
+                        "outline": "#737688",
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "9999px",
+                    },
+                    fontFamily: {
+                        "headline": ["Montserrat", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #191c1d;
+        }
+        h1, h2, h3 {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(0, 82, 255, 0.9) 0%, rgba(0, 30, 100, 0.7) 100%);
+        }
+        .service-card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .service-card-hover:hover .icon-bg {
+            background-color: #FFD700;
+            color: #191c1d;
+        }
+    </style>
+</head>
+<body class="bg-background">
+<!-- Navegación -->
+<nav class="bg-white shadow-md fixed w-full top-0 z-[100]">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex items-center">
+<span class="text-2xl font-extrabold text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary font-bold">bolt</span>
+                        ElectroServicios BA
+                    </span>
+</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-background font-semibold hover:text-primary transition-colors" href="#inicio">Inicio</a>
+<a class="text-on-background font-semibold hover:text-primary transition-colors" href="#servicios">Servicios</a>
+<a class="text-on-background font-semibold hover:text-primary transition-colors" href="#nosotros">Nosotros</a>
+<a class="bg-primary text-white px-6 py-2.5 rounded-lg font-bold hover:bg-blue-700 transition-all shadow-lg hover:shadow-primary/30" href="#contacto">Contacto</a>
+</div>
+<div class="md:hidden">
+<button class="text-primary text-3xl focus:outline-none" id="botonMenu">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Menú Móvil -->
+<div class="hidden md:hidden bg-white border-t border-gray-100 py-4 px-6 space-y-4" id="menu">
+<a class="block text-on-background font-semibold" href="#inicio">Inicio</a>
+<a class="block text-on-background font-semibold" href="#servicios">Servicios</a>
+<a class="block text-on-background font-semibold" href="#nosotros">Nosotros</a>
+<a class="block bg-primary text-white text-center py-3 rounded-lg font-bold" href="#contacto">Contacto</a>
+</div>
+</nav>
+<!-- Sección Inicio (Hero) -->
+<section class="relative pt-20 overflow-hidden min-h-[600px] flex items-center" id="inicio">
+<div class="absolute inset-0">
+<img alt="Electricista profesional trabajando" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTxGIQK17kDk4a_utVIhJ6QcQcIKftyKN7RuKIsgzsvdkHo53fafzAqLS2tqAmYRWtkBBsI45dbZU4f6liNwJp3-XeSbAtDpx-B8L5VHBn6TpYYDVY2W5uuqJsGQa5h4_ahKUj57kDYrBTKy0rvK42PFITs4jXN5oYIKn8esBXPJ7OZhz87q6nZw4Kcavao1B4OOCXKmh44vTh7rcP6HsVc82mnFPqUh2Z-kWxvCh7WM9TA5EbbYFqnfCm0CfvJHtPih4dyb41q2o"/>
+<div class="absolute inset-0 hero-overlay"></div>
+</div>
+<div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-center">
+<h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
+                Soluciones Eléctricas <br/><span class="text-secondary">Seguras y Confiables</span>
+</h1>
+<p class="text-xl text-blue-50 max-w-2xl mx-auto mb-10 font-medium">
+                Instalaciones, reparaciones y mantenimiento de alto nivel para hogares, comercios e industrias. Atención inmediata en CABA y GBA.
+            </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<a class="bg-secondary text-on-secondary px-8 py-4 rounded-xl font-extrabold text-lg flex items-center justify-center gap-2 hover:scale-105 transition-transform shadow-[0_0_20px_rgba(255,215,0,0.4)]" href="tel:+541112345678">
+<span class="material-symbols-outlined">call</span>
+                    LLAMAR AHORA: 11 1234-5678
+                </a>
+<a class="bg-white/10 backdrop-blur-md text-white border-2 border-white/30 px-8 py-4 rounded-xl font-bold text-lg hover:bg-white/20 transition-all" href="#servicios">
+                    Ver Servicios
+                </a>
+</div>
+</div>
+</section>
+<!-- Sección Servicios -->
+<section class="py-24 bg-white" id="servicios">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-extrabold text-primary inline-block relative after:content-[''] after:absolute after:-bottom-4 after:left-1/2 after:-translate-x-1/2 after:w-20 after:h-1.5 after:bg-secondary">
+                    Nuestros Servicios
+                </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Tarjeta 1 -->
+<div class="group service-card-hover bg-surface rounded-2xl p-8 transition-all duration-300 border border-gray-100 flex flex-col items-center text-center">
+<div class="icon-bg w-20 h-20 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6 transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl font-bold">electrical_services</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-4">Instalaciones Eléctricas</h3>
+<p class="text-tertiary">Proyectos nuevos, reformas completas y adecuación a normativas vigentes para todo tipo de inmuebles.</p>
+</div>
+<!-- Tarjeta 2 -->
+<div class="group service-card-hover bg-surface rounded-2xl p-8 transition-all duration-300 border border-gray-100 flex flex-col items-center text-center">
+<div class="icon-bg w-20 h-20 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6 transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl font-bold">build</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-4">Reparaciones y Urgencias</h3>
+<p class="text-tertiary">Fallos de suministro, cortocircuitos y cambios urgentes. Atención profesional las 24 horas.</p>
+</div>
+<!-- Tarjeta 3 -->
+<div class="group service-card-hover bg-surface rounded-2xl p-8 transition-all duration-300 border border-gray-100 flex flex-col items-center text-center">
+<div class="icon-bg w-20 h-20 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6 transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl font-bold">settings_suggest</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-4">Mantenimiento</h3>
+<p class="text-tertiary">Revisiones periódicas, detección preventiva de riesgos y puesta a punto de instalaciones antiguas.</p>
+</div>
+<!-- Tarjeta 4 -->
+<div class="group service-card-hover bg-surface rounded-2xl p-8 transition-all duration-300 border border-gray-100 flex flex-col items-center text-center">
+<div class="icon-bg w-20 h-20 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6 transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl font-bold">lightbulb</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-4">Iluminación LED</h3>
+<p class="text-tertiary">Diseño e instalación de sistemas inteligentes, iluminación LED de bajo consumo y decorativa.</p>
+</div>
+<!-- Tarjeta 5 -->
+<div class="group service-card-hover bg-surface rounded-2xl p-8 transition-all duration-300 border border-gray-100 flex flex-col items-center text-center">
+<div class="icon-bg w-20 h-20 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6 transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl font-bold">domain</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-4">Obras Industriales</h3>
+<p class="text-tertiary">Instalaciones de potencia para locales, fábricas y cumplimiento estricto de normativas de seguridad.</p>
+</div>
+<!-- Tarjeta 6 -->
+<div class="group service-card-hover bg-surface rounded-2xl p-8 transition-all duration-300 border border-gray-100 flex flex-col items-center text-center">
+<div class="icon-bg w-20 h-20 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6 transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl font-bold">verified</span>
+</div>
+<h3 class="text-xl font-bold text-primary mb-4">Certificaciones</h3>
+<p class="text-tertiary">Boletos eléctricos, certificados de puesta a tierra y protocolos de conformidad para habilitaciones.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Sección Nosotros con Imágenes de Impacto -->
+<section class="py-24 bg-surface-container-low overflow-hidden" id="nosotros">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-8 order-2 lg:order-1">
+<div>
+<h2 class="text-3xl font-extrabold text-primary mb-6">¿Quiénes Somos?</h2>
+<p class="text-lg text-tertiary leading-relaxed mb-4">
+                            Somos un equipo de electricistas matriculados con más de 10 años de experiencia transformando la seguridad eléctrica en Buenos Aires. 
+                        </p>
+<p class="text-lg text-tertiary leading-relaxed">
+                            Nos destacamos por la precisión técnica, el uso de materiales normalizados y una transparencia total en nuestros presupuestos. Cumplimos con todas las normativas de la AEA.
+                        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border-l-4 border-secondary">
+<span class="material-symbols-outlined text-primary font-bold">check_circle</span>
+<span class="font-bold text-on-surface">Matrícula Vigente</span>
+</div>
+<div class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border-l-4 border-secondary">
+<span class="material-symbols-outlined text-primary font-bold">verified_user</span>
+<span class="font-bold text-on-surface">Garantía Escrita</span>
+</div>
+<div class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border-l-4 border-secondary">
+<span class="material-symbols-outlined text-primary font-bold">timer</span>
+<span class="font-bold text-on-surface">Atención Rápida</span>
+</div>
+<div class="flex items-center gap-3 bg-white p-4 rounded-xl shadow-sm border-l-4 border-secondary">
+<span class="material-symbols-outlined text-primary font-bold">request_quote</span>
+<span class="font-bold text-on-surface">Presupuesto Sin Costo</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 order-1 lg:order-2">
+<div class="space-y-4">
+<img alt="Iluminación moderna" class="rounded-2xl shadow-xl w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMsf5cTEU0gBdhYCmZHEaFGq0akQhZYxz6sGURIrcx5OHKLt38DrFl1CLPBht071p9anyt25h61zsE7mDWwn8dE3PGWdyQug58dCgFoY0d88PWRWFTmEX1mphynzEb7XV1Ik99IFKkEH89TclvgkqCakcTM4TusArMmsPnTVuSvy-UWJtNICn96-waKP-msuyM5vVnhMBwKJ30tz8T4G4_ixk3g4CsQe0mp_KtxVHw5MS_FVfldcDvc4iN-5hhR3g6i39ibS1XQv8"/>
+<div class="bg-primary p-6 rounded-2xl text-white">
+<p class="text-3xl font-black mb-1">100%</p>
+<p class="text-sm font-bold opacity-80 uppercase tracking-wider">Satisfacción Garantizada</p>
+</div>
+</div>
+<div class="pt-8 space-y-4">
+<div class="bg-secondary p-6 rounded-2xl text-on-secondary">
+<p class="text-3xl font-black mb-1">+10</p>
+<p class="text-sm font-bold opacity-80 uppercase tracking-wider">Años de Trayectoria</p>
+</div>
+<img alt="Infraestructura industrial" class="rounded-2xl shadow-xl w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmgD-kmrgItRRLL6v2cZbrVN13rqz4hyPXwzir0uj8TJ-7F-wNgNMBtYXIhAXzNGbiiQJoM894WaTmrLvTkRYe1pGTQk5zEzmfHz-8T0b8ipFnupugJ9UC-akASfHNUnPRkPR-lbHej0-yNyjBeomk11W1uknKIEqxnIPXqqjQprvhW432djsmLkB_aBVpZJud7BgA86YkGNrrfSD6YHeJJR4GpnbueEnoRT2FORPc9KP7ddSeev0n7rHrIftyFDfd1F_PEZ7k2fY"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sección Contacto -->
+<section class="py-24 bg-white" id="contacto">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-extrabold text-primary inline-block relative after:content-[''] after:absolute after:-bottom-4 after:left-1/2 after:-translate-x-1/2 after:w-20 after:h-1.5 after:bg-secondary">
+                    Contactanos
+                </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-12">
+<div class="lg:col-span-2 space-y-8">
+<div class="bg-primary/5 p-8 rounded-3xl border border-primary/10">
+<h3 class="text-2xl font-bold text-primary mb-8">Información de Contacto</h3>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center shrink-0 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary uppercase tracking-tighter mb-1">WhatsApp / Teléfono</p>
+<p class="text-lg font-bold text-on-surface">11 1234-5678</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center shrink-0 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary uppercase tracking-tighter mb-1">Email</p>
+<p class="text-lg font-bold text-on-surface">info@electroserviciosba.com.ar</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center shrink-0 shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-sm font-bold text-primary uppercase tracking-tighter mb-1">Cobertura</p>
+<p class="text-lg font-bold text-on-surface">CABA y Gran Buenos Aires</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center shrink-0 shadow-lg shadow-secondary/20">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-secondary uppercase tracking-tighter mb-1">Horarios</p>
+<p class="text-lg font-bold text-on-surface">Lunes a Sábados 8 a 20h</p>
+<p class="text-sm font-bold text-primary">Urgencias las 24 Horas</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3">
+<form class="bg-surface p-8 sm:p-10 rounded-3xl shadow-xl border border-gray-100 space-y-6" id="formulario">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-2">Tu Nombre</label>
+<input class="w-full px-4 py-3 rounded-xl border-gray-200 focus:border-primary focus:ring-primary transition-all bg-white" placeholder="Ej: Juan Pérez" required="" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-2">Teléfono / WhatsApp</label>
+<input class="w-full px-4 py-3 rounded-xl border-gray-200 focus:border-primary focus:ring-primary transition-all bg-white" placeholder="Ej: 11 1234-5678" required="" type="tel"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-2">Correo Electrónico</label>
+<input class="w-full px-4 py-3 rounded-xl border-gray-200 focus:border-primary focus:ring-primary transition-all bg-white" placeholder="email@ejemplo.com" type="email"/>
+</div>
+<div>
+<label class="block text-sm font-bold text-on-surface-variant mb-2">¿Cómo podemos ayudarte?</label>
+<textarea class="w-full px-4 py-3 rounded-xl border-gray-200 focus:border-primary focus:ring-primary transition-all bg-white" placeholder="Describe brevemente el servicio que necesitas..." required="" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-white py-4 rounded-xl font-extrabold text-lg hover:bg-blue-700 transition-all shadow-lg hover:shadow-primary/30 flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined">send</span>
+                            ENVIAR SOLICITUD AHORA
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Pie de página -->
+<footer class="bg-[#101827] text-white py-12">
+<div class="max-w-7xl mx-auto px-4 text-center">
+<div class="flex justify-center mb-6">
+<span class="text-2xl font-extrabold text-white flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary font-bold">bolt</span>
+                    ElectroServicios BA
+                </span>
+</div>
+<p class="text-gray-400 max-w-lg mx-auto mb-8 font-medium">
+                Expertos en electricidad matriculados brindando seguridad y soluciones eficientes en Buenos Aires.
+            </p>
+<div class="border-t border-gray-800 pt-8">
+<p class="text-sm text-gray-500 font-semibold">
+                    © 2026 ElectroServicios Buenos Aires | Todos los derechos reservados | Electricistas matriculados AEA
+                </p>
+</div>
+</div>
+</footer>
+<!-- JavaScript -->
+<script>
+        // Menú móvil
+        const botonMenu = document.getElementById('botonMenu');
+        const menu = document.getElementById('menu');
+
+        botonMenu.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Cerrar menú al hacer clic en un enlace
+        const enlaces = menu.querySelectorAll('a');
+        enlaces.forEach(enlace => {
+            enlace.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Envío de formulario
+        const formulario = document.getElementById('formulario');
+        formulario.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('¡Solicitud enviada con éxito! Nos comunicaremos con vos a la brevedad.');
+            formulario.reset();
+        });
+    </script>
+</body></html>
